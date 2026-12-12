@@ -54,9 +54,9 @@ string(REGEX MATCH [[[0-9]+\.[0-9]+\.[0-9]+]] python_ver "${version_contents}")
 
 set(min_required 3.10)
 if(python_ver VERSION_LESS "${min_required}")
-    message(FATAL_ERROR "Found Python version '${python_ver} at ${PYTHON3}' is insufficient for meson. meson requires at least version '${min_required}'")
+    message(FATAL_ERROR "Found Python version '${python_ver}' at '${PYTHON3}' is insufficient for meson. meson requires at least version '${min_required}'")
 else()
-    message(STATUS "Found Python version '${python_ver} at ${PYTHON3}'")
+    message(STATUS "Found Python version '${python_ver}' at '${PYTHON3}'")
 endif()
 
 message(STATUS "Using meson: ${SCRIPT_MESON}")
